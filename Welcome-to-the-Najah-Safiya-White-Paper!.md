@@ -1,6 +1,6 @@
                               
 
-                                     A Disquisition on Najah Safiya (NS7)
+                                     A Didactic on Najah Safiya (NS7)
 
 
 
