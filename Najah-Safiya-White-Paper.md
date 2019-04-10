@@ -7,7 +7,7 @@
 
 1. Introduction
 
-Najah Safiya is an ERC20 token which celebrates music as a lifestyle with an inherant node in cryptocurrency, as it is affiliated with a gaming aspect in production which acts as a crypotcurrency exchange and wallet on it's main site. Bitcoin’s invention is most commonly compared to the time of the American Gold Rush; this analogy is misleading. The analogy equates bitcoin to gold, this is problematic because it forms the view that bitcoins are something closer to gold than fiat currencies, and furthers the
+Najah Safiya is an ERC20 token which celebrates music as a lifestyle with an inherent node in cryptocurrency, as it is affiliated with a gaming aspect in production which acts as a crypotcurrency exchange and wallet on it's main site. Bitcoin’s invention is most commonly compared to the time of the American Gold Rush; this analogy is misleading. The analogy equates bitcoin to gold, this is problematic because it forms the view that bitcoins are something closer to gold than fiat currencies, and furthers the
 confusion between natural and artificial scarcity. An analogy more suitable for reflection and
 analysis a comparison of cryptocurrencies with early coinage, its invention in Lydia and its
 adoption by the Greek poleis around 600 BCE. The times of Greek adoption of coinage were
