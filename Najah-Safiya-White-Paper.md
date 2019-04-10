@@ -624,6 +624,7 @@ Every transaction pays a small fee, this fee is excluded from the money supply, 
 increasing the ratio of gold to Najah Safiya.
 
 3.3 Najah Safiya Coinage
+
 Najah Safiya Coinage produces new money supply; it is organized as a commonwealth where
 inflation immediately profits all users by increasing the base value of Najah Safiya in a greater
 proportion than it decreases it by money inflation.
