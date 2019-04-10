@@ -1,6 +1,6 @@
                               
 
-                                     A Tractate on Najah Safiya (NS7)
+                                     A Disquisition on Najah Safiya (NS7)
 
 
 
