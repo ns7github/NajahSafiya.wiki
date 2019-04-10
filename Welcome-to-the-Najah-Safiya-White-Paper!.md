@@ -632,5 +632,7 @@ proportion than it decreases it by money inflation.
 Hash: SHA512
 v. 2.00
 Najah Safiya Team
-April 9th 2019
+ 
+c. 2019
+
 najahsafiyacoin.co
