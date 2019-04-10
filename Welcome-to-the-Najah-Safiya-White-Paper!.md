@@ -1,6 +1,6 @@
                               
 
-                                         A Treatise on Najah Safiya (NS7)
+                                     A Treatise on Najah Safiya (NS7)
 
 
 
