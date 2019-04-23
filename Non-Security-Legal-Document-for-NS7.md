@@ -177,7 +177,7 @@ is not a security and has very high legal risks due to its decentralized nature 
 :::::::::::::
 
 
-Disclaimer: Juscutum Attorneys Association cannot and does not intend to guarantee that the information given above will coincide with the position of the regulatory authorities. By giving the disclaimer herein Juscutum Attorneys Association disclaims any responsibility for the consequences (whether direct or indirect) that may arise due to differences in the regulatory approaches and approaches identified in this Legal Opinion.
+Disclaimer: Juscutum Attorneys Association cannot and does not intend to guarantee that the information given above will coincide with the position of the regulatory authorities. By giving the disclaimer herein Juscutum Attorneys Association disclaims any responsibility for the consequences (whether direct or indirect) that may arise due to differences in the regulatory approaches and approaches identified in this Legal Opinion. (email: office@juscutum.com)
 
 
 
